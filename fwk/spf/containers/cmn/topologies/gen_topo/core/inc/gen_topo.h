@@ -938,11 +938,10 @@ typedef union gen_topo_port_flags_t
       uint32_t       is_pcm_unpacked :  2; /**< GEN_TOPO_MF_PCM_UNPACKED_V1=0x1 indicates unpacked V1,
                                                 GEN_TOPO_MF_PCM_UNPACKED_V2=0x2 indicates unpacked V2 */
 
-      supports_buffer_reuse_extn: 2; /**< GEN_TOPO_MODULE_* bit mask */
+      uint32_t       supports_buffer_reuse_extn: 2; /**< GEN_TOPO_MODULE_* bit mask */
 #ifdef USES_THIN_TOPO
       uint32_t       thin_topo_can_assign_ext_in_buffer:1;
       uint32_t       thin_topo_can_assign_ext_out_buffer:1;
-#endif
 #endif
    };
    uint32_t          word;
